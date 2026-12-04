@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/
 title: publications
 description: 
-nav: true
+nav: false # hidden from the navbar; the page is still at /publications/
 nav_order: 1
 ---
 
