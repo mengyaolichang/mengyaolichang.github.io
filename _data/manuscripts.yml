@@ -2,16 +2,19 @@
 #
 # Only my own work goes here. Never add a manuscript I am refereeing: those
 # carry "CONFIDENTIAL. Limited circulation. For review only" and may not be
-# redistributed.
+# redistributed. Post builds from source, not copies downloaded from a
+# submission system, which carry that same header.
 #
-# Each entry:
-#   title   required
-#   status  required, e.g. "Under review at IEEE Robotics and Automation Letters"
-#           or "In preparation"
-#   file    required, a filename inside assets/pdf/manuscripts/
-#   note    optional, one line shown under the status
-#
-# - title: Example Title
-#   status: Under review at Physics of Fluids
-#   file: example.pdf
-#   note: Submitted October 2026
+# Each entry: title, status, file (inside assets/pdf/manuscripts/), optional note.
+
+- title: Optimal control theory for the trade-off between power and efficiency of Brownian heat engines
+  status: Physical Review E, revise and resubmit
+  file: pre_brownian_engines.pdf
+
+- title: Optimal Geodesic Curvature Constrained Dubins Path on Sphere with Free Terminal Orientation for Every Turning Radius
+  status: IEEE Robotics and Automation Letters, revise and resubmit
+  file: ral_dubins_free_terminal.pdf
+
+- title: The Weighted Markov-Dubins Problem on a Sphere With Free Terminal Orientation
+  status: Under review at IEEE Robotics and Automation Letters
+  file: ral_weighted_markov_dubins.pdf
