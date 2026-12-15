@@ -1,4 +1,5 @@
-# Manuscripts listed on /manuscripts/.
+# Manuscripts listed on /manuscripts/, in the order they appear in the CV as
+# [5]-[13], so a reader can match the two.
 #
 # Only my own work goes here. Never add a manuscript I am refereeing: those
 # carry "CONFIDENTIAL. Limited circulation. For review only" and may not be
@@ -6,10 +7,6 @@
 # submission system, which carry that same header.
 #
 # Each entry: title, status, file (inside assets/pdf/manuscripts/), optional note.
-
-- title: Optimal control theory for the trade-off between power and efficiency of Brownian heat engines
-  status: Physical Review E, revise and resubmit
-  file: pre_brownian_engines.pdf
 
 - title: Optimal Geodesic Curvature Constrained Dubins Path on Sphere with Free Terminal Orientation for Every Turning Radius
   status: IEEE Robotics and Automation Letters, revise and resubmit
@@ -19,8 +16,31 @@
   status: Under review at IEEE Robotics and Automation Letters
   file: ral_weighted_markov_dubins.pdf
 
-- title: Optimal steering of a diffusing vortex gas
+- title: Optimal control theory for the trade-off between power and efficiency of Brownian heat engines
+  status: Physical Review E, revise and resubmit
+  file: pre_brownian_engines.pdf
+
+- title: Optimal steering of a diffusing vortex gas is an axial strain
   status: Physics of Fluids, revise and resubmit
   file: pof_vortex_gas.pdf
-  note: Submitted as "Mean-field control of diffusing point vortices and forced two-dimensional Navier–Stokes flow"; retitled in revision
 
+- title: Candidate Optimal Paths for a Dubins Vehicle on a Sphere for Every Turning Radius
+  status: In preparation
+  file: dubins_candidates_every_radius.pdf
+
+- title: Time-Optimal Paths of a Convexified Reeds-Shepp Vehicle on a Sphere With Free Terminal Orientation
+  status: In preparation
+  file: crs_sphere_free_terminal.pdf
+
+- title: Pursuit-Evasion Games With Unreliable Capture
+  status: In preparation
+  file: pe_unreliable_capture.pdf
+
+- title: An Isochron-Based Capture Criterion for Pursuit-Evasion Games of Isotropic Linear Players
+  status: In preparation
+  file: pe_isochron_capture.pdf
+
+- title: Reach-Avoid Games on a Sphere
+  status: In preparation
+  file: reach_avoid_sphere.pdf
+  note: To be submitted to IEEE Control Systems Letters
