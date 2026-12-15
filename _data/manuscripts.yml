@@ -18,3 +18,9 @@
 - title: The Weighted Markov-Dubins Problem on a Sphere With Free Terminal Orientation
   status: Under review at IEEE Robotics and Automation Letters
   file: ral_weighted_markov_dubins.pdf
+
+- title: Optimal steering of a diffusing vortex gas
+  status: Physics of Fluids, revise and resubmit
+  file: pof_vortex_gas.pdf
+  note: Submitted as "Mean-field control of diffusing point vortices and forced two-dimensional Navier–Stokes flow"; retitled in revision
+
