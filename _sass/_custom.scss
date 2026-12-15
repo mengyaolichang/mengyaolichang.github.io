@@ -37,3 +37,28 @@
     margin-top: 0.2rem;
   }
 }
+
+// Manuscripts page: a plain list, one entry per manuscript.
+.manuscripts-list {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    margin-bottom: 1.4rem;
+  }
+
+  .manuscript-title {
+    line-height: 1.35;
+
+    a {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+
+  .manuscript-status,
+  .manuscript-note {
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+}

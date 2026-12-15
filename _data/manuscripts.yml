@@ -1,0 +1,17 @@
+# Manuscripts listed on /manuscripts/.
+#
+# Only my own work goes here. Never add a manuscript I am refereeing: those
+# carry "CONFIDENTIAL. Limited circulation. For review only" and may not be
+# redistributed.
+#
+# Each entry:
+#   title   required
+#   status  required, e.g. "Under review at IEEE Robotics and Automation Letters"
+#           or "In preparation"
+#   file    required, a filename inside assets/pdf/manuscripts/
+#   note    optional, one line shown under the status
+#
+# - title: Example Title
+#   status: Under review at Physics of Fluids
+#   file: example.pdf
+#   note: Submitted October 2026
