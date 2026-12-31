@@ -8,6 +8,11 @@
 #
 # Each entry: title, status, file (inside assets/pdf/manuscripts/), optional note.
 
+- title: Optimal steering of a diffusing vortex gas is an axial strain
+  status: Physics of Fluids, accepted
+  note: Accepted 30 December 2026; not yet online
+  file: pof_vortex_gas.pdf
+
 - title: Optimal Geodesic Curvature Constrained Dubins Path on Sphere with Free Terminal Orientation for Every Turning Radius
   status: IEEE Robotics and Automation Letters, revise and resubmit
   file: ral_dubins_free_terminal.pdf
@@ -19,11 +24,6 @@
 - title: Optimal control theory for the trade-off between power and efficiency of Brownian heat engines
   status: Physical Review E, revise and resubmit
   file: pre_brownian_engines.pdf
-
-- title: Optimal steering of a diffusing vortex gas is an axial strain
-  status: Physics of Fluids, accepted
-  note: Accepted 30 December 2026; not yet online
-  file: pof_vortex_gas.pdf
 
 - title: Candidate Optimal Paths for a Dubins Vehicle on a Sphere for Every Turning Radius
   status: In preparation
