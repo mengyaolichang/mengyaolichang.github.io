@@ -40,6 +40,10 @@
       year: 2026
       description:
         - IEEE Signal Processing Letters
+    - title: Optimal steering of a diffusing vortex gas is an axial strain
+      year: 2026
+      description:
+        - Physics of Fluids (accepted)
     - title: Projected Hessian Direction Estimation by Comparisons under Hölder Smoothness
       year: 2026
       description:
@@ -88,10 +92,6 @@
       year: 2026
       description:
         - Under review at IEEE Robotics and Automation Letters
-    - title: Optimal steering of a diffusing vortex gas is an axial strain
-      year: 2026
-      description:
-        - Physics of Fluids, revise and resubmit
     - title: Optimal Geodesic Curvature Constrained Dubins Path on Sphere with Free Terminal Orientation for Every Turning Radius
       year: 2026
       description:
